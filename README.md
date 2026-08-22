@@ -34,6 +34,9 @@ Focused on Processor Microarchitecture, RTL Design, Cache/Memory Subsystems, and
 | **[lowRISC/ibex](https://github.com/lowRISC/ibex)** | RISC-V Core RTL | Upstream PR | Verification & RTL parameterization exploration |
 | **[lowRISC/opentitan](https://github.com/lowRISC/opentitan)** | Silicon Root-of-Trust | Contributor | Open-source hardware tooling & IP validation |
 
+---
+
+### 🏛️ Featured Hardware Projects
 
 - 🚀 **[M32_MCU_V1](https://github.com/shausindustries/M32_MCU_V1)**: 32-bit SoC integrating a pipelined CPU core with an on-chip peripheral subsystem (UART, I2C, Timers, GPIO) synthesized to Sky130 standard cells.
 - ⚙️ **[Mips_32_processor](https://github.com/shausindustries/Mips_32_processor)**: Evolutionary CPU architecture: Single-Cycle $\rightarrow$ 5-Stage Pipeline with Forwarding/Stalls $\rightarrow$ 2-Bit Dynamic Branch Prediction $\rightarrow$ Tomasulo Out-of-Order Engine.
@@ -47,7 +50,3 @@ Focused on Processor Microarchitecture, RTL Design, Cache/Memory Subsystems, and
 
 - 💼 **LinkedIn**: [linkedin.com/in/your-profile](https://linkedin.com)
 - 🎯 **Target**: MS in Germany (Winter 2027) | Digital Design & RISC-V Architecture Opportunities
-
----
-
-### 🏛️ Featured Hardware Projects
