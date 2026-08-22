@@ -34,8 +34,6 @@ Focused on Processor Microarchitecture, RTL Design, Cache/Memory Subsystems, and
 | **[lowRISC/ibex](https://github.com/lowRISC/ibex)** | RISC-V Core RTL | Upstream PR | Verification & RTL parameterization exploration |
 | **[lowRISC/opentitan](https://github.com/lowRISC/opentitan)** | Silicon Root-of-Trust | Contributor | Open-source hardware tooling & IP validation |
 
-┌───────────────────────────────────────────────────────────┐ │ M32_MCU_V1 │ │ 32-bit Pipelined Microcontroller SoC on Sky130 │ │ [Memory-Mapped UART | I2C | Timers | 32-line GPIO] │ └──────────────┬─────────────────────────────┬──────────────┘ │ │ ▼ ▼ ┌─────────────────────────────┐┌─────────────────────────────┐ │ Mips_32_processor ││ DirectCache │ │ 5-Stage Pipelined + OoO Core││ Direct-Mapped L1 Data Cache │ │ Forwarding, BHT/BTB, ROB/RS ││ Write-Back / Line Fill FSM │ └──────────────┬──────────────┘└─────────────┬───────────────┘ │ │ ▼ ▼ ┌─────────────────────────────┐┌─────────────────────────────┐ │ 6TSRAMBitcell ││ digital-arithmetic-units │ │ Full Custom Transistor Cell ││ Adders, Radix-4 Multiplier, │ │ Magic VLSI Layout in Sky130 ││ Non-Restoring Divider │ └─────────────────────────────┘└─────────────────────────────┘
-
 
 - 🚀 **[M32_MCU_V1](https://github.com/shausindustries/M32_MCU_V1)**: 32-bit SoC integrating a pipelined CPU core with an on-chip peripheral subsystem (UART, I2C, Timers, GPIO) synthesized to Sky130 standard cells.
 - ⚙️ **[Mips_32_processor](https://github.com/shausindustries/Mips_32_processor)**: Evolutionary CPU architecture: Single-Cycle $\rightarrow$ 5-Stage Pipeline with Forwarding/Stalls $\rightarrow$ 2-Bit Dynamic Branch Prediction $\rightarrow$ Tomasulo Out-of-Order Engine.
