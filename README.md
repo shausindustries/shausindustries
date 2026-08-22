@@ -1,4 +1,4 @@
-# Hi, I'm Shaurya 👋
+# Hi, I'm Shau 👋
 
 **Digital IC & Microarchitecture Engineer | Aspiring Master's in Microelectronics & CompArch (Germany)**  
 Focused on Processor Microarchitecture, RTL Design, Cache/Memory Subsystems, and Open-Source ASIC Implementation (SkyWater 130nm).
