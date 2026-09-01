@@ -27,15 +27,6 @@ Focused on Processor Microarchitecture, RTL Design, Cache/Memory Subsystems, and
 
 ---
 
-### 🌐 Upstream Open-Source Silicon Contributions
-
-| Project / Ecosystem | Focus Area | Status / PR | Details |
-| :--- | :--- | :--- | :--- |
-| **[lowRISC/ibex](https://github.com/lowRISC/ibex)** | RISC-V Core RTL | Upstream PR | Verification & RTL parameterization exploration |
-| **[lowRISC/opentitan](https://github.com/lowRISC/opentitan)** | Silicon Root-of-Trust | Contributor | Open-source hardware tooling & IP validation |
-
----
-
 ### 🏛️ Featured Hardware Projects
 
 - 🚀 **[M32_MCU_V1](https://github.com/shausindustries/M32_MCU_V1)**: 32-bit SoC integrating a pipelined CPU core with an on-chip peripheral subsystem (UART, I2C, Timers, GPIO) synthesized to Sky130 standard cells.
