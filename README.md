@@ -39,5 +39,5 @@ Focused on Processor Microarchitecture, RTL Design, Cache/Memory Subsystems, and
 
 ### 📬 Contact & Links
 
-- 💼 **LinkedIn**: [linkedin.com/in/your-profile](https://linkedin.com)
+- 💼 **LinkedIn**: [linkedin.com/in/your-profile](www.linkedin.com/in/shaurya-g-a4321b227)
 - 🎯 **Target**: MS in Germany (Winter 2027) | Digital Design & RISC-V Architecture Opportunities
